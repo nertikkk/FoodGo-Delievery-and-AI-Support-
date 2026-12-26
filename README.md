@@ -1,5 +1,5 @@
 # FoodGo **Video Exam (FoodGO)** 
-#[Watch on Youtube](https://youtu.be/O0JmpZPFZUA)
+**#[Watch on Youtube](https://youtu.be/O0JmpZPFZUA)**
 
 Food delivery platform with built-in AI customer support. It is a study project about design patterns: every pattern here solves a real task in the system, and a late order opens a support ticket by itself.
 
